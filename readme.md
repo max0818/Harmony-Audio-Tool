@@ -1,4 +1,4 @@
-# 🎵 Elements of Harmony — WebTool
+# 🎵 Harmony Audio Tool
 
 ## README
 
